@@ -1,25 +1,31 @@
-# Full Stack AI Splitwise Clone with Next JS, Convex, Tailwind, Inngest, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/Ce7O3p7-YDI
+💰 AI Splitwise Clone
 
-![splitr](https://github.com/user-attachments/assets/11e138c4-efcf-4a85-8586-f2993da118d8)
+This is a full-stack personal expense-sharing app inspired by Splitwise. It helps users split group expenses, track balances, and settle up easily — all in one place. I also added AI support to generate smart summaries and suggestions using OpenAI.
 
-### Make sure to create a `.env` file with following variables -
 
-```
-# Deployment used by `npx convex dev`
-CONVEX_DEPLOYMENT=
 
-NEXT_PUBLIC_CONVEX_URL=
+What It Does
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
+- ➕ Add personal or group expenses  
+- 👥 Create groups and track shared costs  
+- ⚖️ See who owes what in real-time  
+- 🤖 Use AI to get summaries like:  
+  *"You spent the most on food this month"*  
+- 📊 View pie charts and stats for spending habits  
+- 🧾 Settle up easily with friends  
+- 🔐 Login/signup with JWT authentication
 
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 
-CLERK_JWT_ISSUER_DOMAIN=
+Tech Stack
 
-RESEND_API_KEY=
+Frontend  
+- React.js  
+- Tailwind CSS  
+- Chart.js (for visualizations)
 
-GEMINI_API_KEY=
-```
+  Backend
+- Node.js  
+- Express.js  
+- MongoDB Atlas  
+- JWT Authentication  
+- OpenAI API (for AI summaries)
